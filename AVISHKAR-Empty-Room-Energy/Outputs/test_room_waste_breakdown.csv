@@ -1,0 +1,6 @@
+room_id,room_type,Pred_Occ_Pct,Total_kWh,Light_Waste_kWh,Fan_Waste_kWh,Plug_Waste_kWh,Total_Waste_kWh,Waste_Share_%
+1,Lecture room,13.1,356.45,23.89,3.37,16.34,43.61,12.23
+2,Lecture room,20.7,152.76,6.33,1.16,9.12,16.61,10.87
+3,Office space,42.5,146.2,0.0,0.12,0.0,0.12,0.08
+4,Office space,63.6,357.11,4.67,3.07,72.63,80.38,22.51
+5,Library space,37.0,104.06,6.2,1.41,1.27,8.87,8.52
