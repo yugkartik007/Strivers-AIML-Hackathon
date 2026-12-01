@@ -1,4 +1,0 @@
-Strategy,Test_9Day_kWh,Annualized_52Wk_kWh_Est,Annual_Cost_SGD_Illustrative,Annual_CO2_kg_Illustrative
-(a) Fixed Timetable (08:00-18:00),1730.89,50003.6,12500.89,20401.5
-(b) Manual Switching (Recorded Actual),1116.58,32256.7,8064.18,13160.7
-(c) ML Occupancy-Aware Control (Simulated),966.99,27935.2,6983.79,11397.5

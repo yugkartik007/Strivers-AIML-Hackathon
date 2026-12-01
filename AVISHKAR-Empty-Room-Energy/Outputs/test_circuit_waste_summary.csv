@@ -1,4 +1,0 @@
-Circuit,Total_kWh,Wasted_kWh,Waste_Share_%,Flagged_5min_Slots
-lighting_energy,261.13,41.09,15.74,1117
-ceiling_fan_energy,56.1,9.13,16.28,925
-plug_load_energy,799.36,99.37,12.43,713
